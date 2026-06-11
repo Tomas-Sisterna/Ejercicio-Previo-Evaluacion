@@ -1,4 +1,5 @@
 <p *ngIf="mostrarSaludo" [ngClass]="colorSaludo">¡Hola, {{ nombre | uppercaseNombre }}!</p>
-
+<button (click)="toggleSaludo()">Ocultar saludo</button>
 <button (click)="colorSaludo = 'rojo'">Rojo</button>
 <button (click)="colorSaludo = 'verde'">Verde</button>
+<button (click)="irADespedida()">Despedirse</button>
